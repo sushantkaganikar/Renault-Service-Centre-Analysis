@@ -1,0 +1,551 @@
+﻿Record_ID,Record_Date,Customer_Area,Vehicle_Model,Vehicle_Age_Years,Distance_to_Existing_Service_km,Service_Requirement,Estimated_Service_Bill_INR,Estimated_Variable_Cost_INR,Willing_to_Use_Local_Centre,Estimated_Visits_Per_Year,Customer_Intent,Estimated_Contribution_INR,Potential_Annual_Revenue_INR
+GK0001,2021-01-02 10:35:41,Gokak Rural,Renault Kwid,6,12,Brake service,4100,1900,Maybe,1,Would travel to existing centre,2200,4100
+GK0002,2021-01-02 17:57:08,Gokak Rural,Renault Kiger,1,32,Battery,5500,4200,Maybe,0,Would travel to existing centre,1300,0
+GK0003,2021-01-03 21:49:37,Gokak,Renault Triber,9,12,Oil change,2600,1200,Yes,2,Would travel to existing centre,1400,5200
+GK0004,2021-01-04 10:18:57,Yadwad,Renault Duster,5,12,General repair,4850,2900,Maybe,2,Would travel to existing centre,1950,9700
+GK0005,2021-01-06 10:36:56,Gokak,Renault Triber,6,32,Periodic maintenance,4850,2150,Yes,2,Would travel to existing centre,2700,9700
+GK0006,2021-01-10 07:37:02,Gokak,Renault Kwid,9,32,General repair,5350,3100,Yes,1,Would travel to existing centre,2250,5350
+GK0007,2021-01-11 01:36:53,Konnur,Renault Kiger,7,25,AC repair,5050,2450,Yes,1,Not currently planning service,2600,5050
+GK0008,2021-01-11 08:33:38,Gokak,Renault Duster,3,25,Oil change,2350,1050,Yes,1,Would consider local centre,1300,2350
+GK0009,2021-01-14 07:07:38,Gokak,Renault Triber,9,18,Tyre service,3500,2450,Yes,1,Not currently planning service,1050,3500
+GK0010,2021-01-14 12:38:43,Gokak,Renault Captur,10,18,Oil change,2250,1100,Maybe,1,Would travel to existing centre,1150,2250
+GK0011,2021-01-16 14:51:06,Gokak,Renault Kiger,1,8,Periodic maintenance,4050,2050,Yes,2,Would consider local centre,2000,8100
+GK0012,2021-01-17 00:59:28,Gokak,Renault Captur,7,8,Oil change,2350,1250,Yes,2,Not currently planning service,1100,4700
+GK0013,2021-01-17 18:39:29,Gokak Rural,Renault Kiger,6,18,Periodic maintenance,3950,2050,Yes,3,Not currently planning service,1900,11850
+GK0014,2021-01-18 07:58:18,Mudalgi,Renault Kiger,5,60,Brake service,3400,2100,Maybe,1,Would travel to existing centre,1300,3400
+GK0015,2021-01-18 10:27:31,Gokak Rural,Renault Kwid,5,8,Oil change,2550,1250,Yes,1,Would consider local centre,1300,2550
+GK0016,2021-01-18 20:41:16,Gokak,Renault Kiger,10,60,Oil change,2050,1200,No,0,Would consider local centre,850,0
+GK0017,2021-01-19 13:32:35,Gokak,Renault Kwid,3,12,AC repair,4900,2450,Yes,3,Would consider local centre,2450,14700
+GK0018,2021-01-22 05:46:09,Yadwad,Renault Kwid,6,8,Periodic maintenance,3900,2200,Yes,2,Would consider local centre,1700,7800
+GK0019,2021-01-22 22:37:33,Yadwad,Renault Triber,9,32,Periodic maintenance,4800,2000,Yes,2,Would travel to existing centre,2800,9600
+GK0020,2021-01-23 03:05:01,Gokak Rural,Renault Captur,8,5,Oil change,2350,1200,Maybe,2,Would travel to existing centre,1150,4700
+GK0021,2021-01-23 07:35:17,Gokak Rural,Renault Kwid,6,50,Oil change,2050,1100,Yes,1,Would travel to existing centre,950,2050
+GK0022,2021-01-24 16:36:28,Gokak,Renault Duster,10,60,Battery,4850,3950,Maybe,0,Would travel to existing centre,900,0
+GK0023,2021-01-25 04:05:28,Gokak,Renault Kwid,6,60,Oil change,1900,1050,Maybe,1,Would consider local centre,850,1900
+GK0024,2021-01-26 12:07:06,Gokak,Renault Triber,5,25,Oil change,2250,1150,Yes,1,Would consider local centre,1100,2250
+GK0025,2021-01-27 11:01:47,Yadwad,Renault Captur,5,32,Periodic maintenance,3700,2150,Yes,1,Not currently planning service,1550,3700
+GK0026,2021-01-27 17:52:08,Gokak,Renault Triber,5,50,Oil change,1950,1050,Maybe,0,Would consider local centre,900,0
+GK0027,2021-01-28 08:37:30,Gokak,Renault Duster,6,40,Tyre service,2700,2350,Maybe,0,Would travel to existing centre,350,0
+GK0028,2021-01-30 01:49:59,Gokak,Renault Captur,3,8,Periodic maintenance,4250,2000,Yes,1,Would travel to existing centre,2250,4250
+GK0029,2021-01-30 03:39:58,Gokak Rural,Renault Captur,9,12,Periodic maintenance,4650,1900,Maybe,0,Not currently planning service,2750,0
+GK0030,2021-01-30 09:41:22,Gokak Rural,Renault Captur,9,32,Periodic maintenance,4750,2150,Maybe,1,Would consider local centre,2600,4750
+GK0031,2021-01-30 19:13:10,Gokak,Renault Duster,5,12,Periodic maintenance,4600,2200,Yes,1,Would travel to existing centre,2400,4600
+GK0032,2021-01-31 05:14:10,Gokak,Renault Kiger,4,25,AC repair,5150,2150,Yes,1,Would consider local centre,3000,5150
+GK0033,2021-02-02 11:12:25,Gokak,Renault Kiger,2,32,AC repair,3850,2400,Maybe,1,Not currently planning service,1450,3850
+GK0034,2021-02-02 17:28:15,Yadwad,Renault Kwid,5,8,Brake service,4300,2050,No,0,Not currently planning service,2250,0
+GK0035,2021-02-02 19:25:34,Konnur,Renault Triber,3,18,Periodic maintenance,4250,2100,Yes,3,Would travel to existing centre,2150,12750
+GK0036,2021-02-03 02:14:55,Mudalgi,Renault Duster,7,40,Tyre service,2600,2100,No,0,Would consider local centre,500,0
+GK0037,2021-02-03 03:37:07,Gokak,Renault Kwid,9,25,Oil change,2550,1150,Yes,1,Would consider local centre,1400,2550
+GK0038,2021-02-04 00:50:26,Mudalgi,Renault Duster,10,8,Oil change,2250,1100,No,0,Would travel to existing centre,1150,0
+GK0039,2021-02-04 23:46:12,Gokak Rural,Renault Triber,10,32,AC repair,4950,2200,Yes,1,Would travel to existing centre,2750,4950
+GK0040,2021-02-05 03:55:55,Gokak,Renault Duster,9,18,Oil change,2400,1100,No,0,Not currently planning service,1300,0
+GK0041,2021-02-05 07:09:44,Mudalgi,Renault Captur,10,12,Periodic maintenance,3700,1900,No,0,Would consider local centre,1800,0
+GK0042,2021-02-05 07:28:09,Gokak,Renault Duster,7,40,Tyre service,3400,2250,Yes,1,Would travel to existing centre,1150,3400
+GK0043,2021-02-06 00:05:55,Gokak Rural,Renault Kwid,2,18,Tyre service,2750,2150,Maybe,0,Would travel to existing centre,600,0
+GK0044,2021-02-06 14:57:29,Gokak,Renault Kwid,6,25,AC repair,4100,2350,Maybe,0,Not currently planning service,1750,0
+GK0045,2021-02-07 03:31:58,Gokak,Renault Kwid,2,25,Oil change,2300,1050,No,0,Would travel to existing centre,1250,0
+GK0046,2021-02-08 06:30:34,Gokak,Renault Kwid,1,40,Oil change,2150,1050,Yes,1,Would travel to existing centre,1100,2150
+GK0047,2021-02-08 14:59:01,Gokak Rural,Renault Kwid,1,8,Periodic maintenance,3950,1950,Yes,1,Would travel to existing centre,2000,3950
+GK0048,2021-02-08 16:53:53,Gokak,Renault Duster,5,18,Periodic maintenance,3950,1850,Yes,2,Would travel to existing centre,2100,7900
+GK0049,2021-02-09 05:06:23,Konnur,Renault Kiger,6,18,Battery,5250,3900,Yes,1,Would consider local centre,1350,5250
+GK0050,2021-02-09 10:00:52,Gokak,Renault Duster,5,5,General repair,4350,2650,Maybe,1,Not currently planning service,1700,4350
+GK0051,2021-02-09 10:53:32,Gokak,Renault Kwid,2,32,Tyre service,2950,2050,Yes,1,Would travel to existing centre,900,2950
+GK0052,2021-02-11 11:01:12,Mudalgi,Renault Triber,6,12,Oil change,2150,1100,Maybe,0,Not currently planning service,1050,0
+GK0053,2021-02-14 01:12:33,Konnur,Renault Kwid,3,60,Tyre service,3300,2450,No,0,Would consider local centre,850,0
+GK0054,2021-02-14 15:34:48,Gokak Rural,Renault Kwid,7,12,Oil change,2050,1250,Maybe,0,Would consider local centre,800,0
+GK0055,2021-02-14 16:17:42,Yadwad,Renault Kwid,10,60,Oil change,2200,1050,Yes,2,Not currently planning service,1150,4400
+GK0056,2021-02-15 10:04:37,Mudalgi,Renault Kwid,10,8,Periodic maintenance,4450,2000,Yes,1,Would travel to existing centre,2450,4450
+GK0057,2021-02-16 01:23:28,Konnur,Renault Captur,9,32,Oil change,2100,1100,No,0,Would consider local centre,1000,0
+GK0058,2021-02-16 08:50:31,Gokak,Renault Kwid,9,40,Oil change,2550,1250,Yes,1,Would travel to existing centre,1300,2550
+GK0059,2021-02-16 14:04:49,Gokak,Renault Kiger,1,12,Periodic maintenance,4600,2150,Yes,1,Would travel to existing centre,2450,4600
+GK0060,2021-02-16 16:54:01,Gokak,Renault Kiger,7,40,Brake service,4300,1900,Maybe,1,Would travel to existing centre,2400,4300
+GK0061,2021-02-17 10:17:25,Gokak,Renault Duster,2,50,Oil change,2250,1150,No,0,Not currently planning service,1100,0
+GK0062,2021-02-17 23:21:06,Gokak Rural,Renault Triber,4,25,AC repair,4450,2150,Yes,1,Not currently planning service,2300,4450
+GK0063,2021-02-18 02:40:45,Gokak,Renault Kwid,1,12,General repair,4700,3050,Maybe,1,Would travel to existing centre,1650,4700
+GK0064,2021-02-18 07:25:17,Gokak,Renault Triber,3,32,Periodic maintenance,3750,2150,Yes,1,Not currently planning service,1600,3750
+GK0065,2021-02-18 14:33:02,Yadwad,Renault Triber,6,8,Periodic maintenance,3700,2000,Yes,1,Not currently planning service,1700,3700
+GK0066,2021-02-18 17:13:04,Gokak,Renault Kwid,5,32,Oil change,2500,1150,Maybe,1,Not currently planning service,1350,2500
+GK0067,2021-02-19 00:43:04,Gokak,Renault Kwid,3,60,Oil change,2450,1200,Yes,2,Would travel to existing centre,1250,4900
+GK0068,2021-02-19 09:39:10,Gokak Rural,Renault Kiger,1,32,Periodic maintenance,3850,2150,No,0,Would consider local centre,1700,0
+GK0069,2021-02-19 14:13:44,Yadwad,Renault Duster,3,8,Battery,6000,4050,No,0,Not currently planning service,1950,0
+GK0070,2021-02-20 10:52:41,Yadwad,Renault Kwid,8,25,Periodic maintenance,3950,2200,Yes,1,Would consider local centre,1750,3950
+GK0071,2021-02-21 06:39:13,Gokak,Renault Kiger,5,12,Tyre service,3450,2450,Maybe,0,Not currently planning service,1000,0
+GK0072,2021-02-21 08:06:02,Gokak Rural,Renault Triber,7,40,Brake service,3250,2050,Yes,1,Would consider local centre,1200,3250
+GK0073,2021-02-22 01:54:53,Yadwad,Renault Kiger,9,18,Tyre service,2900,2150,Maybe,0,Would travel to existing centre,750,0
+GK0074,2021-02-22 15:17:36,Gokak Rural,Renault Duster,4,32,General repair,4350,3050,Yes,1,Would travel to existing centre,1300,4350
+GK0075,2021-02-22 15:46:48,Gokak Rural,Renault Kiger,2,32,Oil change,1900,1250,Yes,2,Would travel to existing centre,650,3800
+GK0076,2021-02-23 02:18:27,Ghataprabha,Renault Kwid,2,12,Tyre service,3450,2350,Maybe,2,Would consider local centre,1100,6900
+GK0077,2021-02-25 18:34:08,Gokak,Renault Kiger,8,18,Tyre service,3050,2250,Maybe,0,Would consider local centre,800,0
+GK0078,2021-02-25 18:39:21,Gokak Rural,Renault Kwid,2,5,Periodic maintenance,4750,1850,Yes,2,Would consider local centre,2900,9500
+GK0079,2021-02-26 02:03:38,Ghataprabha,Renault Kwid,8,50,Periodic maintenance,4400,2200,Maybe,0,Not currently planning service,2200,0
+GK0080,2021-02-26 06:02:55,Ghataprabha,Renault Kwid,3,8,Brake service,4200,2100,Maybe,0,Not currently planning service,2100,0
+GK0081,2021-02-26 12:40:41,Gokak,Renault Duster,10,25,Oil change,2050,1150,Maybe,0,Would travel to existing centre,900,0
+GK0082,2021-03-01 03:31:56,Mudalgi,Renault Duster,6,12,Brake service,3300,2100,Yes,1,Not currently planning service,1200,3300
+GK0083,2021-03-02 20:59:02,Gokak,Renault Kiger,10,40,Periodic maintenance,4950,1850,Maybe,0,Would travel to existing centre,3100,0
+GK0084,2021-03-04 07:20:25,Gokak,Renault Duster,4,12,Periodic maintenance,4150,2100,No,0,Not currently planning service,2050,0
+GK0085,2021-03-04 13:23:47,Gokak Rural,Renault Triber,5,60,AC repair,5300,2200,Maybe,1,Would travel to existing centre,3100,5300
+GK0086,2021-03-05 20:01:53,Yadwad,Renault Kiger,9,8,Brake service,3450,1900,Yes,1,Would consider local centre,1550,3450
+GK0087,2021-03-08 11:13:26,Gokak,Renault Kwid,2,12,Brake service,3350,2300,Maybe,0,Would travel to existing centre,1050,0
+GK0088,2021-03-11 12:02:00,Gokak,Renault Duster,4,40,General repair,4650,2900,No,0,Would travel to existing centre,1750,0
+GK0089,2021-03-11 15:19:12,Yadwad,Renault Triber,7,32,AC repair,5000,2400,Yes,1,Would travel to existing centre,2600,5000
+GK0090,2021-03-12 12:34:42,Gokak,Renault Kwid,7,18,Periodic maintenance,4350,1900,Maybe,0,Would consider local centre,2450,0
+GK0091,2021-03-13 08:33:20,Gokak,Renault Triber,8,40,Periodic maintenance,4300,1900,Maybe,1,Would travel to existing centre,2400,4300
+GK0092,2021-03-13 10:57:44,Gokak,Renault Triber,2,40,General repair,5150,3100,Yes,2,Would consider local centre,2050,10300
+GK0093,2021-03-13 12:54:41,Gokak,Renault Kwid,9,12,Tyre service,2900,2450,Yes,1,Would travel to existing centre,450,2900
+GK0094,2021-03-13 22:48:46,Gokak,Renault Kwid,9,12,Periodic maintenance,4850,2150,No,0,Would consider local centre,2700,0
+GK0095,2021-03-15 16:33:27,Gokak,Renault Triber,3,12,Periodic maintenance,3700,2150,Yes,2,Not currently planning service,1550,7400
+GK0096,2021-03-15 18:20:47,Gokak,Renault Kwid,2,12,Periodic maintenance,4450,1900,Yes,1,Not currently planning service,2550,4450
+GK0097,2021-03-16 12:12:01,Ghataprabha,Renault Kiger,3,32,General repair,5200,2600,Yes,1,Would travel to existing centre,2600,5200
+GK0098,2021-03-17 11:09:06,Gokak Rural,Renault Duster,4,32,Periodic maintenance,3700,1950,Yes,2,Would travel to existing centre,1750,7400
+GK0099,2021-03-18 05:55:09,Gokak Rural,Renault Kiger,6,32,Battery,5400,4600,Yes,3,Would travel to existing centre,800,16200
+GK0100,2021-03-18 20:55:44,Yadwad,Renault Kwid,2,8,General repair,4850,2750,Yes,2,Would travel to existing centre,2100,9700
+GK0101,2021-03-20 11:36:25,Gokak Rural,Renault Kwid,1,32,Battery,5950,4200,Yes,1,Would travel to existing centre,1750,5950
+GK0102,2021-03-21 10:12:32,Gokak,Renault Triber,3,12,Tyre service,2900,2050,No,0,Would consider local centre,850,0
+GK0103,2021-03-21 21:15:27,Gokak,Renault Kwid,7,25,Tyre service,3500,2200,No,0,Would travel to existing centre,1300,0
+GK0104,2021-03-22 22:10:22,Mudalgi,Renault Kwid,8,25,General repair,5750,3100,Yes,1,Would consider local centre,2650,5750
+GK0105,2021-03-22 22:13:30,Gokak Rural,Renault Captur,1,5,Oil change,2450,1050,Maybe,0,Would consider local centre,1400,0
+GK0106,2021-03-23 06:22:59,Konnur,Renault Kwid,8,50,Oil change,1950,1150,No,0,Would consider local centre,800,0
+GK0107,2021-03-24 17:09:40,Gokak,Renault Triber,1,5,Oil change,2400,1200,Maybe,0,Would consider local centre,1200,0
+GK0108,2021-03-24 19:18:48,Gokak,Renault Kiger,10,18,General repair,4300,3100,No,0,Would travel to existing centre,1200,0
+GK0109,2021-03-26 09:51:16,Gokak Rural,Renault Triber,9,25,Periodic maintenance,4650,1950,Maybe,0,Would consider local centre,2700,0
+GK0110,2021-03-27 02:52:41,Gokak,Renault Duster,8,18,Tyre service,3150,2200,No,0,Would consider local centre,950,0
+GK0111,2021-03-27 08:08:03,Gokak,Renault Duster,7,50,General repair,5300,2950,Yes,1,Would travel to existing centre,2350,5300
+GK0112,2021-03-27 19:08:56,Ghataprabha,Renault Captur,10,18,Brake service,3400,2200,Maybe,1,Would travel to existing centre,1200,3400
+GK0113,2021-03-28 01:36:02,Gokak,Renault Kiger,4,8,General repair,4600,2800,No,0,Would travel to existing centre,1800,0
+GK0114,2021-03-30 13:54:26,Gokak,Renault Kwid,2,18,Tyre service,2900,2200,Maybe,0,Would travel to existing centre,700,0
+GK0115,2021-03-30 16:05:31,Gokak,Renault Triber,7,18,General repair,5450,2850,Maybe,1,Would travel to existing centre,2600,5450
+GK0116,2021-03-31 10:50:49,Gokak,Renault Triber,5,18,Tyre service,3450,2050,No,0,Not currently planning service,1400,0
+GK0117,2021-03-31 14:44:36,Gokak,Renault Duster,9,12,Oil change,2500,1050,No,0,Not currently planning service,1450,0
+GK0118,2021-03-31 21:17:52,Konnur,Renault Kiger,2,60,Tyre service,3300,2050,Maybe,1,Not currently planning service,1250,3300
+GK0119,2021-04-01 06:12:56,Ghataprabha,Renault Kwid,4,8,General repair,5200,2800,Yes,1,Not currently planning service,2400,5200
+GK0120,2021-04-01 18:21:29,Gokak,Renault Triber,3,32,Periodic maintenance,3900,2150,Yes,2,Would travel to existing centre,1750,7800
+GK0121,2021-04-01 19:27:16,Gokak Rural,Renault Triber,9,32,General repair,5300,2900,Yes,1,Would consider local centre,2400,5300
+GK0122,2021-04-03 07:56:27,Gokak,Renault Kwid,8,40,Brake service,3750,1950,Yes,1,Would consider local centre,1800,3750
+GK0123,2021-04-03 08:35:46,Gokak Rural,Renault Kwid,4,8,Oil change,2450,1100,Yes,1,Not currently planning service,1350,2450
+GK0124,2021-04-03 17:47:41,Mudalgi,Renault Kwid,3,25,Battery,4950,4550,Maybe,1,Would travel to existing centre,400,4950
+GK0125,2021-04-03 21:07:26,Mudalgi,Renault Captur,7,12,Periodic maintenance,4200,1950,Maybe,1,Not currently planning service,2250,4200
+GK0126,2021-04-05 05:06:38,Yadwad,Renault Kwid,6,32,Periodic maintenance,3850,1950,Maybe,1,Would consider local centre,1900,3850
+GK0127,2021-04-05 16:18:46,Gokak Rural,Renault Duster,4,8,Brake service,3300,2150,Maybe,0,Would consider local centre,1150,0
+GK0128,2021-04-06 17:21:39,Gokak Rural,Renault Kwid,9,8,Periodic maintenance,3800,1950,No,0,Would travel to existing centre,1850,0
+GK0129,2021-04-06 18:41:28,Gokak,Renault Kwid,3,18,AC repair,5100,2200,Maybe,2,Would consider local centre,2900,10200
+GK0130,2021-04-07 10:08:36,Mudalgi,Renault Triber,4,8,Brake service,4450,2150,Yes,1,Would travel to existing centre,2300,4450
+GK0131,2021-04-10 01:32:45,Gokak,Renault Kiger,5,18,Oil change,2250,1050,Maybe,0,Would travel to existing centre,1200,0
+GK0132,2021-04-10 05:07:19,Yadwad,Renault Duster,3,12,Periodic maintenance,4150,1850,Yes,1,Would travel to existing centre,2300,4150
+GK0133,2021-04-10 20:58:39,Gokak Rural,Renault Duster,5,50,Tyre service,3400,2400,Maybe,1,Would consider local centre,1000,3400
+GK0134,2021-04-11 10:28:45,Gokak,Renault Triber,4,40,General repair,5450,2900,Yes,1,Would travel to existing centre,2550,5450
+GK0135,2021-04-11 20:29:04,Konnur,Renault Kiger,1,18,General repair,5450,2900,No,0,Would consider local centre,2550,0
+GK0136,2021-04-12 15:06:32,Other nearby,Renault Kwid,8,50,Oil change,2150,1100,Yes,2,Would travel to existing centre,1050,4300
+GK0137,2021-04-15 01:25:58,Gokak Rural,Renault Kiger,1,32,Periodic maintenance,4450,1950,Yes,2,Would travel to existing centre,2500,8900
+GK0138,2021-04-15 02:23:20,Mudalgi,Renault Kwid,2,5,Battery,6200,4050,Yes,2,Would consider local centre,2150,12400
+GK0139,2021-04-15 09:00:36,Gokak,Renault Kwid,4,12,Periodic maintenance,3850,2100,Maybe,0,Would consider local centre,1750,0
+GK0140,2021-04-15 19:51:23,Yadwad,Renault Kiger,6,12,Periodic maintenance,4700,1850,Yes,2,Would consider local centre,2850,9400
+GK0141,2021-04-16 05:28:39,Gokak,Renault Triber,7,18,Brake service,3300,2150,Maybe,1,Would travel to existing centre,1150,3300
+GK0142,2021-04-17 00:41:51,Gokak Rural,Renault Triber,1,12,Periodic maintenance,4900,2100,Maybe,0,Not currently planning service,2800,0
+GK0143,2021-04-17 13:06:09,Gokak,Renault Triber,1,32,Periodic maintenance,4150,2000,No,0,Would travel to existing centre,2150,0
+GK0144,2021-04-17 13:30:05,Gokak,Renault Kwid,8,5,AC repair,4800,2200,Maybe,0,Not currently planning service,2600,0
+GK0145,2021-04-18 02:12:13,Yadwad,Renault Triber,10,12,General repair,4800,3000,Yes,2,Would consider local centre,1800,9600
+GK0146,2021-04-18 19:16:16,Gokak,Renault Kwid,3,8,Oil change,2100,1150,Yes,1,Would travel to existing centre,950,2100
+GK0147,2021-04-18 22:43:26,Gokak,Renault Kwid,2,18,Oil change,2600,1150,Yes,2,Not currently planning service,1450,5200
+GK0148,2021-04-19 21:06:37,Gokak Rural,Renault Triber,6,32,Oil change,2500,1100,Yes,1,Would consider local centre,1400,2500
+GK0149,2021-04-20 02:38:01,Gokak,Renault Kwid,4,18,Oil change,2450,1150,No,0,Would travel to existing centre,1300,0
+GK0150,2021-04-22 00:11:22,Yadwad,Renault Triber,7,40,Oil change,1900,1100,Maybe,1,Would travel to existing centre,800,1900
+GK0151,2021-04-23 05:23:20,Konnur,Renault Kwid,6,12,Oil change,1900,1200,Yes,1,Not currently planning service,700,1900
+GK0152,2021-04-23 10:49:27,Gokak,Renault Duster,10,40,Periodic maintenance,3750,2000,Yes,1,Would consider local centre,1750,3750
+GK0153,2021-04-23 16:49:28,Mudalgi,Renault Kwid,4,32,General repair,5100,3050,Maybe,0,Would travel to existing centre,2050,0
+GK0154,2021-04-23 21:17:31,Gokak,Renault Kiger,3,8,General repair,4350,2900,Maybe,0,Not currently planning service,1450,0
+GK0155,2021-04-24 13:18:52,Gokak Rural,Renault Triber,1,12,Periodic maintenance,4100,2150,No,0,Would travel to existing centre,1950,0
+GK0156,2021-04-25 18:46:28,Gokak,Renault Kwid,1,40,General repair,5650,3050,Yes,2,Would consider local centre,2600,11300
+GK0157,2021-04-26 12:36:49,Gokak,Renault Duster,1,8,Oil change,2450,1100,Yes,2,Would travel to existing centre,1350,4900
+GK0158,2021-04-26 23:03:55,Konnur,Renault Triber,8,12,AC repair,4950,2100,Maybe,1,Would consider local centre,2850,4950
+GK0159,2021-04-27 04:01:36,Gokak,Renault Kwid,6,25,Battery,5200,3950,No,0,Would travel to existing centre,1250,0
+GK0160,2021-04-27 08:58:04,Gokak,Renault Duster,8,8,Periodic maintenance,4700,1950,No,0,Not currently planning service,2750,0
+GK0161,2021-04-27 09:25:00,Gokak,Renault Kwid,9,12,AC repair,4050,2200,No,0,Would consider local centre,1850,0
+GK0162,2021-04-27 18:57:02,Yadwad,Renault Kwid,4,32,Periodic maintenance,4250,2100,Yes,1,Would consider local centre,2150,4250
+GK0163,2021-04-28 14:09:59,Gokak,Renault Duster,4,60,General repair,5550,2750,Maybe,1,Would consider local centre,2800,5550
+GK0164,2021-04-29 15:23:59,Gokak Rural,Renault Kwid,1,8,Tyre service,3400,2200,No,0,Not currently planning service,1200,0
+GK0165,2021-04-30 04:11:15,Gokak,Renault Kwid,5,18,Oil change,1950,1100,Maybe,2,Would travel to existing centre,850,3900
+GK0166,2021-04-30 17:58:13,Gokak Rural,Renault Duster,2,25,Periodic maintenance,4100,1850,Maybe,0,Would consider local centre,2250,0
+GK0167,2021-05-01 00:50:08,Gokak Rural,Renault Duster,1,12,Periodic maintenance,4750,2000,Maybe,1,Would consider local centre,2750,4750
+GK0168,2021-05-02 16:14:12,Gokak,Renault Triber,7,32,Tyre service,2750,2050,Yes,1,Would consider local centre,700,2750
+GK0169,2021-05-02 17:06:50,Gokak,Renault Kiger,2,32,Battery,5250,3850,Maybe,0,Would consider local centre,1400,0
+GK0170,2021-05-02 21:01:20,Gokak,Renault Triber,5,18,Oil change,2150,1250,Yes,1,Not currently planning service,900,2150
+GK0171,2021-05-03 12:00:15,Yadwad,Renault Triber,5,18,Periodic maintenance,4500,1850,No,0,Would travel to existing centre,2650,0
+GK0172,2021-05-03 18:45:29,Gokak,Renault Triber,6,25,Periodic maintenance,4850,1950,Maybe,0,Would travel to existing centre,2900,0
+GK0173,2021-05-05 02:19:54,Konnur,Renault Duster,9,18,Periodic maintenance,4300,1850,Yes,1,Not currently planning service,2450,4300
+GK0174,2021-05-06 02:07:22,Gokak Rural,Renault Kwid,8,25,General repair,4700,2950,Maybe,0,Would travel to existing centre,1750,0
+GK0175,2021-05-06 21:51:59,Gokak,Renault Duster,8,8,Oil change,2100,1050,Yes,2,Not currently planning service,1050,4200
+GK0176,2021-05-07 13:45:23,Gokak Rural,Renault Triber,7,8,Battery,5500,4550,Maybe,0,Not currently planning service,950,0
+GK0177,2021-05-08 01:22:07,Gokak,Renault Kwid,10,12,Tyre service,3100,2450,Yes,2,Would consider local centre,650,6200
+GK0178,2021-05-08 17:06:12,Gokak,Renault Duster,4,8,Oil change,2550,1150,Yes,1,Would consider local centre,1400,2550
+GK0179,2021-05-10 22:11:34,Mudalgi,Renault Duster,9,12,Periodic maintenance,4600,2100,Maybe,0,Would travel to existing centre,2500,0
+GK0180,2021-05-11 05:01:33,Ghataprabha,Renault Triber,2,18,Periodic maintenance,4850,2200,Yes,1,Not currently planning service,2650,4850
+GK0181,2021-05-12 01:02:18,Gokak,Renault Triber,2,32,Periodic maintenance,3700,2150,Maybe,1,Would consider local centre,1550,3700
+GK0182,2021-05-12 14:02:13,Konnur,Renault Kiger,3,8,Periodic maintenance,4600,2200,Yes,1,Would consider local centre,2400,4600
+GK0183,2021-05-12 23:51:01,Gokak,Renault Triber,3,25,General repair,4250,3050,No,0,Not currently planning service,1200,0
+GK0184,2021-05-13 13:06:29,Konnur,Renault Triber,7,25,General repair,5800,2700,No,0,Would consider local centre,3100,0
+GK0185,2021-05-14 01:21:24,Gokak Rural,Renault Triber,9,50,Periodic maintenance,4650,2100,Maybe,0,Would travel to existing centre,2550,0
+GK0186,2021-05-14 03:00:53,Gokak Rural,Renault Kiger,8,12,Oil change,2350,1100,Maybe,1,Would consider local centre,1250,2350
+GK0187,2021-05-15 06:51:45,Gokak,Renault Triber,2,50,Tyre service,2700,2150,Yes,1,Would travel to existing centre,550,2700
+GK0188,2021-05-15 11:49:14,Konnur,Renault Kiger,4,8,AC repair,5250,2450,Yes,2,Would consider local centre,2800,10500
+GK0189,2021-05-15 19:03:17,Gokak Rural,Renault Duster,1,18,Periodic maintenance,4000,2000,Yes,2,Would travel to existing centre,2000,8000
+GK0190,2021-05-17 02:25:46,Gokak Rural,Renault Kwid,6,12,Periodic maintenance,4600,1850,Maybe,0,Would consider local centre,2750,0
+GK0191,2021-05-17 12:29:37,Gokak,Renault Captur,3,5,Periodic maintenance,3750,2100,Yes,1,Would consider local centre,1650,3750
+GK0192,2021-05-17 14:42:02,Gokak,Renault Kwid,1,8,Periodic maintenance,4950,2200,Yes,1,Would consider local centre,2750,4950
+GK0193,2021-05-18 15:31:02,Gokak,Renault Triber,5,12,Periodic maintenance,4400,1900,Maybe,1,Would consider local centre,2500,4400
+GK0194,2021-05-18 20:15:56,Gokak,Renault Duster,1,25,Tyre service,3100,2400,Maybe,0,Would travel to existing centre,700,0
+GK0195,2021-05-19 10:01:49,Gokak Rural,Renault Kwid,6,32,Periodic maintenance,3900,1900,Yes,2,Would travel to existing centre,2000,7800
+GK0196,2021-05-19 16:22:48,Gokak,Renault Triber,7,5,Brake service,3950,2200,Maybe,1,Not currently planning service,1750,3950
+GK0197,2021-05-19 19:11:08,Gokak,Renault Kwid,9,8,AC repair,4800,2150,Yes,1,Would consider local centre,2650,4800
+GK0198,2021-05-21 00:18:30,Gokak,Renault Duster,1,12,Battery,5350,4100,Maybe,0,Not currently planning service,1250,0
+GK0199,2021-05-22 20:39:22,Gokak Rural,Renault Duster,9,8,Periodic maintenance,4800,1850,Maybe,2,Would travel to existing centre,2950,9600
+GK0200,2021-05-23 21:58:51,Konnur,Renault Triber,10,12,Brake service,3500,2150,Maybe,1,Would consider local centre,1350,3500
+GK0201,2021-05-24 13:38:39,Mudalgi,Renault Kwid,3,12,Periodic maintenance,4800,1800,Yes,2,Not currently planning service,3000,9600
+GK0202,2021-05-25 06:03:45,Gokak,Renault Kwid,2,12,Periodic maintenance,4400,2050,Maybe,1,Not currently planning service,2350,4400
+GK0203,2021-05-25 09:23:06,Gokak,Renault Kwid,6,60,Periodic maintenance,4100,1950,Maybe,1,Would consider local centre,2150,4100
+GK0204,2021-05-26 09:42:43,Gokak,Renault Kiger,6,12,Periodic maintenance,4450,1900,Yes,1,Would travel to existing centre,2550,4450
+GK0205,2021-05-28 02:08:13,Gokak,Renault Kiger,6,12,Brake service,4300,2100,Yes,1,Not currently planning service,2200,4300
+GK0206,2021-05-29 09:28:28,Gokak,Renault Triber,6,12,Battery,5100,4300,Yes,2,Would consider local centre,800,10200
+GK0207,2021-05-29 20:15:07,Gokak,Renault Kiger,1,18,Oil change,2100,1050,No,0,Would consider local centre,1050,0
+GK0208,2021-05-30 04:15:09,Gokak,Renault Kiger,5,40,AC repair,4000,2400,Yes,2,Would consider local centre,1600,8000
+GK0209,2021-05-31 06:21:31,Gokak,Renault Kwid,1,12,Brake service,3850,2250,Maybe,0,Would consider local centre,1600,0
+GK0210,2021-05-31 10:12:46,Ghataprabha,Renault Captur,10,60,General repair,5450,3000,Yes,1,Would travel to existing centre,2450,5450
+GK0211,2021-05-31 16:45:31,Gokak Rural,Renault Triber,7,18,Brake service,3700,2250,Yes,1,Would travel to existing centre,1450,3700
+GK0212,2021-06-01 15:08:52,Gokak,Renault Triber,3,8,Oil change,2250,1250,Maybe,1,Would travel to existing centre,1000,2250
+GK0213,2021-06-01 20:24:20,Mudalgi,Renault Duster,8,32,Periodic maintenance,3600,1950,Yes,1,Would travel to existing centre,1650,3600
+GK0214,2021-06-01 21:07:59,Other nearby,Renault Triber,1,8,Periodic maintenance,4050,2000,Yes,1,Not currently planning service,2050,4050
+GK0215,2021-06-02 01:45:45,Gokak,Renault Kwid,9,18,Battery,5800,4400,Maybe,1,Would travel to existing centre,1400,5800
+GK0216,2021-06-02 16:40:07,Mudalgi,Renault Kiger,7,8,Periodic maintenance,4550,1900,Yes,1,Would consider local centre,2650,4550
+GK0217,2021-06-03 14:23:41,Gokak,Renault Kwid,3,18,Periodic maintenance,4900,2200,Yes,1,Would travel to existing centre,2700,4900
+GK0218,2021-06-04 01:30:58,Gokak,Renault Captur,7,12,Periodic maintenance,4450,2050,Maybe,0,Would consider local centre,2400,0
+GK0219,2021-06-04 03:35:25,Gokak Rural,Renault Duster,7,25,Oil change,1900,1250,Yes,1,Would travel to existing centre,650,1900
+GK0220,2021-06-05 01:24:18,Yadwad,Renault Triber,9,5,Brake service,3350,2150,No,0,Would travel to existing centre,1200,0
+GK0221,2021-06-06 06:26:27,Gokak,Renault Captur,2,18,Periodic maintenance,4150,1850,Maybe,1,Not currently planning service,2300,4150
+GK0222,2021-06-06 11:51:29,Gokak,Renault Duster,10,12,Brake service,3950,2100,No,0,Would travel to existing centre,1850,0
+GK0223,2021-06-06 20:10:26,Yadwad,Renault Triber,3,25,Tyre service,2950,2100,Yes,3,Not currently planning service,850,8850
+GK0224,2021-06-07 03:15:01,Gokak,Renault Captur,6,18,Oil change,2450,1100,No,0,Not currently planning service,1350,0
+GK0225,2021-06-07 20:26:15,Gokak Rural,Renault Kwid,8,8,Periodic maintenance,3800,2150,Maybe,1,Would travel to existing centre,1650,3800
+GK0226,2021-06-07 22:50:02,Gokak Rural,Renault Duster,8,12,Periodic maintenance,3650,1900,Yes,1,Would travel to existing centre,1750,3650
+GK0227,2021-06-08 01:59:49,Gokak,Renault Kiger,1,25,General repair,5450,2950,Yes,1,Would consider local centre,2500,5450
+GK0228,2021-06-08 06:35:47,Yadwad,Renault Kwid,5,12,AC repair,4900,2450,Maybe,0,Would consider local centre,2450,0
+GK0229,2021-06-09 03:40:19,Gokak,Renault Kwid,10,18,Battery,5050,4000,Maybe,1,Would consider local centre,1050,5050
+GK0230,2021-06-09 14:51:30,Ghataprabha,Renault Triber,5,12,Periodic maintenance,4550,1800,Yes,1,Would travel to existing centre,2750,4550
+GK0231,2021-06-09 19:17:50,Gokak Rural,Renault Triber,2,8,Periodic maintenance,3900,2100,Yes,1,Would consider local centre,1800,3900
+GK0232,2021-06-11 03:49:28,Gokak,Renault Triber,6,12,Periodic maintenance,4100,1950,Maybe,1,Would consider local centre,2150,4100
+GK0233,2021-06-11 11:32:16,Gokak,Renault Kwid,1,8,Battery,4850,3950,Yes,1,Would travel to existing centre,900,4850
+GK0234,2021-06-12 16:31:56,Gokak,Renault Kwid,4,12,Battery,5550,4200,Maybe,1,Would travel to existing centre,1350,5550
+GK0235,2021-06-12 19:14:25,Yadwad,Renault Kwid,5,5,Periodic maintenance,3850,2200,Yes,1,Would consider local centre,1650,3850
+GK0236,2021-06-13 00:02:00,Konnur,Renault Triber,6,25,Periodic maintenance,4850,2150,No,0,Would travel to existing centre,2700,0
+GK0237,2021-06-13 04:15:02,Gokak,Renault Duster,8,40,Brake service,3950,1950,No,0,Would consider local centre,2000,0
+GK0238,2021-06-16 01:28:26,Gokak,Renault Kwid,6,18,Periodic maintenance,3700,1900,Maybe,0,Would travel to existing centre,1800,0
+GK0239,2021-06-16 12:56:22,Konnur,Renault Duster,3,32,Periodic maintenance,4100,2150,Yes,1,Would consider local centre,1950,4100
+GK0240,2021-06-16 19:34:49,Gokak,Renault Kwid,7,12,General repair,5700,3050,Maybe,2,Would travel to existing centre,2650,11400
+GK0241,2021-06-17 11:24:29,Gokak,Renault Kiger,10,5,Periodic maintenance,4300,2100,Yes,2,Would consider local centre,2200,8600
+GK0242,2021-06-18 19:04:11,Gokak Rural,Renault Kwid,9,12,AC repair,5300,2050,Yes,1,Would consider local centre,3250,5300
+GK0243,2021-06-20 04:52:08,Other nearby,Renault Kwid,5,5,General repair,5150,3000,No,0,Not currently planning service,2150,0
+GK0244,2021-06-20 13:34:26,Gokak,Renault Kwid,2,50,Oil change,2050,1200,No,0,Would consider local centre,850,0
+GK0245,2021-06-20 23:14:45,Yadwad,Renault Triber,5,18,Oil change,2050,1150,No,0,Would travel to existing centre,900,0
+GK0246,2021-06-21 09:37:26,Gokak,Renault Kiger,7,32,General repair,4550,2900,Yes,1,Would travel to existing centre,1650,4550
+GK0247,2021-06-22 18:00:28,Mudalgi,Renault Triber,4,5,Brake service,4000,1950,Yes,2,Would travel to existing centre,2050,8000
+GK0248,2021-06-24 03:00:23,Yadwad,Renault Kwid,1,25,Oil change,2400,1150,Yes,1,Would consider local centre,1250,2400
+GK0249,2021-06-24 14:00:40,Other nearby,Renault Kwid,6,8,Tyre service,3050,2150,Maybe,1,Would consider local centre,900,3050
+GK0250,2021-06-24 14:47:08,Gokak,Renault Duster,2,32,Periodic maintenance,3600,2100,Yes,3,Would travel to existing centre,1500,10800
+GK0251,2021-06-24 17:15:54,Gokak,Renault Triber,8,18,Periodic maintenance,4900,1900,Yes,1,Not currently planning service,3000,4900
+GK0252,2021-06-26 18:02:19,Gokak,Renault Kwid,3,40,Battery,6150,4050,Yes,1,Would travel to existing centre,2100,6150
+GK0253,2021-06-27 00:32:36,Gokak,Renault Triber,1,12,Periodic maintenance,4350,1850,No,0,Would consider local centre,2500,0
+GK0254,2021-06-27 11:10:37,Konnur,Renault Kwid,1,25,Periodic maintenance,4150,2100,Yes,1,Would consider local centre,2050,4150
+GK0255,2021-06-30 00:22:44,Gokak,Renault Kwid,7,18,General repair,4950,2700,Maybe,1,Would consider local centre,2250,4950
+GK0256,2021-06-30 22:17:10,Gokak,Renault Triber,1,32,Oil change,2250,1150,Yes,1,Would consider local centre,1100,2250
+GK0257,2021-07-01 15:23:12,Yadwad,Renault Triber,4,5,Tyre service,3050,2450,No,0,Not currently planning service,600,0
+GK0258,2021-07-01 16:45:57,Gokak Rural,Renault Kiger,9,8,Oil change,2100,1050,Maybe,1,Would consider local centre,1050,2100
+GK0259,2021-07-01 17:04:50,Gokak,Renault Duster,7,18,Periodic maintenance,4000,2150,No,0,Not currently planning service,1850,0
+GK0260,2021-07-02 08:58:55,Gokak,Renault Duster,5,50,Periodic maintenance,4700,2150,Yes,3,Would travel to existing centre,2550,14100
+GK0261,2021-07-02 12:08:03,Gokak,Renault Triber,2,18,Periodic maintenance,4950,2100,Yes,1,Not currently planning service,2850,4950
+GK0262,2021-07-02 15:42:50,Gokak Rural,Renault Kwid,2,40,Brake service,3300,2250,Yes,1,Not currently planning service,1050,3300
+GK0263,2021-07-02 21:00:18,Gokak,Renault Kwid,5,25,General repair,5100,3100,Yes,1,Would travel to existing centre,2000,5100
+GK0264,2021-07-03 00:34:21,Gokak Rural,Renault Kwid,6,18,General repair,5700,3050,Yes,1,Would consider local centre,2650,5700
+GK0265,2021-07-03 08:24:22,Gokak,Renault Triber,5,18,Tyre service,2850,2150,Yes,1,Would consider local centre,700,2850
+GK0266,2021-07-04 10:52:07,Gokak,Renault Captur,1,50,Periodic maintenance,4100,1800,Yes,2,Would consider local centre,2300,8200
+GK0267,2021-07-04 11:49:41,Gokak,Renault Kwid,10,8,Periodic maintenance,3650,2100,Maybe,0,Would consider local centre,1550,0
+GK0268,2021-07-05 09:11:48,Gokak Rural,Renault Duster,9,12,Brake service,4500,2200,Yes,1,Would consider local centre,2300,4500
+GK0269,2021-07-07 09:14:48,Gokak,Renault Kiger,6,25,Battery,5600,3950,Maybe,1,Would travel to existing centre,1650,5600
+GK0270,2021-07-09 02:48:10,Ghataprabha,Renault Kwid,8,5,Battery,6050,4250,No,0,Not currently planning service,1800,0
+GK0271,2021-07-09 15:06:32,Mudalgi,Renault Duster,8,8,Oil change,2250,1050,Maybe,1,Would travel to existing centre,1200,2250
+GK0272,2021-07-09 16:55:38,Gokak,Renault Kwid,7,40,General repair,4850,3150,Maybe,1,Would travel to existing centre,1700,4850
+GK0273,2021-07-10 04:16:33,Gokak,Renault Kiger,4,12,Periodic maintenance,3600,1950,Yes,1,Would travel to existing centre,1650,3600
+GK0274,2021-07-11 22:11:04,Gokak,Renault Kwid,6,40,Periodic maintenance,4000,2050,Yes,1,Would travel to existing centre,1950,4000
+GK0275,2021-07-12 06:44:38,Konnur,Renault Duster,4,40,Periodic maintenance,3950,1950,Yes,1,Would travel to existing centre,2000,3950
+GK0276,2021-07-12 21:11:19,Yadwad,Renault Triber,3,8,Periodic maintenance,3600,1900,Yes,2,Would consider local centre,1700,7200
+GK0277,2021-07-13 02:18:51,Mudalgi,Renault Kiger,9,25,Periodic maintenance,4750,2150,No,0,Not currently planning service,2600,0
+GK0278,2021-07-13 06:37:34,Mudalgi,Renault Triber,8,12,Periodic maintenance,3900,2100,Yes,1,Would consider local centre,1800,3900
+GK0279,2021-07-13 09:06:44,Yadwad,Renault Kwid,9,12,Periodic maintenance,4200,2100,Yes,2,Would travel to existing centre,2100,8400
+GK0280,2021-07-14 11:07:58,Gokak,Renault Kiger,3,32,Battery,4850,3850,Maybe,1,Would travel to existing centre,1000,4850
+GK0281,2021-07-20 02:13:50,Gokak Rural,Renault Kiger,9,18,Periodic maintenance,4750,2050,No,0,Would travel to existing centre,2700,0
+GK0282,2021-07-20 02:43:21,Yadwad,Renault Duster,3,12,Oil change,2050,1250,Yes,1,Would consider local centre,800,2050
+GK0283,2021-07-20 10:29:02,Yadwad,Renault Duster,8,40,Brake service,4400,2100,Maybe,0,Would travel to existing centre,2300,0
+GK0284,2021-07-21 15:37:54,Konnur,Renault Kwid,5,50,Periodic maintenance,4350,2200,Yes,2,Would consider local centre,2150,8700
+GK0285,2021-07-21 18:30:28,Gokak,Renault Triber,3,40,Oil change,2450,1050,Yes,1,Would travel to existing centre,1400,2450
+GK0286,2021-07-24 15:11:46,Gokak,Renault Kwid,5,12,AC repair,5000,2250,Yes,1,Would travel to existing centre,2750,5000
+GK0287,2021-07-24 23:49:09,Gokak Rural,Renault Kiger,5,60,General repair,4750,2750,Yes,2,Would travel to existing centre,2000,9500
+GK0288,2021-07-25 23:08:52,Gokak,Renault Kwid,6,18,Periodic maintenance,3750,1950,No,0,Would consider local centre,1800,0
+GK0289,2021-07-26 04:40:35,Gokak,Renault Kiger,10,8,Oil change,2150,1050,No,0,Would consider local centre,1100,0
+GK0290,2021-07-26 09:20:20,Yadwad,Renault Duster,8,60,General repair,5450,3000,Maybe,2,Would consider local centre,2450,10900
+GK0291,2021-07-28 09:08:10,Gokak Rural,Renault Triber,10,18,Oil change,2350,1150,Yes,1,Would travel to existing centre,1200,2350
+GK0292,2021-07-28 09:32:40,Gokak,Renault Kwid,8,40,Oil change,2500,1200,No,0,Would travel to existing centre,1300,0
+GK0293,2021-07-28 12:00:43,Gokak,Renault Duster,9,8,General repair,5500,2750,Yes,1,Would consider local centre,2750,5500
+GK0294,2021-07-28 19:55:39,Gokak,Renault Triber,2,18,Tyre service,3100,2100,Maybe,1,Would travel to existing centre,1000,3100
+GK0295,2021-07-29 07:44:54,Gokak Rural,Renault Duster,7,8,General repair,5100,2850,Maybe,0,Would consider local centre,2250,0
+GK0296,2021-07-29 18:14:26,Konnur,Renault Kwid,3,12,Tyre service,3500,2350,No,0,Would travel to existing centre,1150,0
+GK0297,2021-07-29 22:00:21,Konnur,Renault Kwid,8,18,Battery,5800,4400,Maybe,1,Would consider local centre,1400,5800
+GK0298,2021-07-30 15:22:56,Gokak Rural,Renault Kwid,6,25,Periodic maintenance,4200,1850,Maybe,0,Would consider local centre,2350,0
+GK0299,2021-07-31 01:33:52,Gokak,Renault Triber,4,40,AC repair,4500,2100,Yes,1,Would consider local centre,2400,4500
+GK0300,2021-08-01 02:35:43,Konnur,Renault Triber,8,50,Periodic maintenance,4650,2200,Yes,1,Would travel to existing centre,2450,4650
+GK0301,2021-08-01 14:47:54,Gokak,Renault Duster,8,25,Battery,5200,3950,Yes,1,Would consider local centre,1250,5200
+GK0302,2021-08-02 01:24:46,Mudalgi,Renault Triber,8,12,Battery,5600,4550,Yes,2,Would travel to existing centre,1050,11200
+GK0303,2021-08-03 01:59:50,Gokak Rural,Renault Duster,2,32,Periodic maintenance,3950,2200,Yes,1,Would travel to existing centre,1750,3950
+GK0304,2021-08-03 14:11:12,Konnur,Renault Kiger,2,8,General repair,5100,3000,Yes,1,Would travel to existing centre,2100,5100
+GK0305,2021-08-04 00:47:41,Gokak,Renault Kwid,2,40,Periodic maintenance,4550,2050,Yes,3,Would travel to existing centre,2500,13650
+GK0306,2021-08-04 06:41:13,Gokak Rural,Renault Captur,1,32,Oil change,2600,1100,Maybe,1,Not currently planning service,1500,2600
+GK0307,2021-08-04 09:25:39,Gokak,Renault Kiger,1,5,Periodic maintenance,4550,2200,No,0,Would consider local centre,2350,0
+GK0308,2021-08-06 05:06:08,Mudalgi,Renault Kiger,7,32,Periodic maintenance,4000,1950,No,0,Would travel to existing centre,2050,0
+GK0309,2021-08-07 07:52:36,Gokak,Renault Kwid,4,32,General repair,4600,2900,Yes,1,Would travel to existing centre,1700,4600
+GK0310,2021-08-07 16:08:50,Yadwad,Renault Duster,2,12,Periodic maintenance,3850,2050,Maybe,2,Would consider local centre,1800,7700
+GK0311,2021-08-08 00:46:35,Gokak,Renault Triber,6,12,Periodic maintenance,4900,1900,Maybe,1,Would consider local centre,3000,4900
+GK0312,2021-08-08 11:24:15,Gokak,Renault Triber,6,8,AC repair,4800,2350,No,0,Would travel to existing centre,2450,0
+GK0313,2021-08-08 11:54:15,Gokak,Renault Triber,10,12,Periodic maintenance,3850,2000,Yes,1,Would consider local centre,1850,3850
+GK0314,2021-08-08 18:10:20,Gokak Rural,Renault Kwid,2,25,Tyre service,3000,2150,Maybe,0,Would consider local centre,850,0
+GK0315,2021-08-09 10:42:25,Mudalgi,Renault Kiger,4,8,General repair,4250,3100,Yes,1,Would consider local centre,1150,4250
+GK0316,2021-08-10 05:27:39,Gokak,Renault Triber,8,5,Periodic maintenance,4400,2050,Maybe,0,Would consider local centre,2350,0
+GK0317,2021-08-12 16:19:04,Konnur,Renault Duster,9,18,Periodic maintenance,3900,2050,No,0,Would travel to existing centre,1850,0
+GK0318,2021-08-13 10:23:12,Gokak Rural,Renault Duster,8,8,Periodic maintenance,4400,2050,Maybe,1,Would travel to existing centre,2350,4400
+GK0319,2021-08-15 01:53:27,Yadwad,Renault Kwid,3,12,Periodic maintenance,4150,2000,Yes,1,Not currently planning service,2150,4150
+GK0320,2021-08-15 03:53:29,Gokak Rural,Renault Kwid,7,18,Brake service,3650,2150,Yes,1,Not currently planning service,1500,3650
+GK0321,2021-08-15 23:04:46,Other nearby,Renault Kwid,2,60,AC repair,5100,2350,No,0,Would travel to existing centre,2750,0
+GK0322,2021-08-16 12:08:47,Other nearby,Renault Triber,7,25,Oil change,2550,1200,No,0,Not currently planning service,1350,0
+GK0323,2021-08-16 12:15:03,Ghataprabha,Renault Kiger,4,25,General repair,5850,3100,Yes,1,Not currently planning service,2750,5850
+GK0324,2021-08-16 22:05:17,Ghataprabha,Renault Triber,2,5,Oil change,2550,1050,Yes,2,Would consider local centre,1500,5100
+GK0325,2021-08-17 17:09:17,Other nearby,Renault Kwid,10,12,Periodic maintenance,4750,2000,Maybe,2,Not currently planning service,2750,9500
+GK0326,2021-08-18 01:14:14,Gokak Rural,Renault Kwid,7,12,Periodic maintenance,4250,1950,Yes,1,Would consider local centre,2300,4250
+GK0327,2021-08-18 17:16:55,Gokak Rural,Renault Kwid,3,32,Brake service,3650,1950,Yes,2,Would travel to existing centre,1700,7300
+GK0328,2021-08-19 18:43:48,Mudalgi,Renault Kwid,2,18,Periodic maintenance,4150,2000,Yes,3,Not currently planning service,2150,12450
+GK0329,2021-08-20 12:53:37,Gokak,Renault Captur,4,25,General repair,5000,3150,Maybe,0,Not currently planning service,1850,0
+GK0330,2021-08-21 00:24:50,Mudalgi,Renault Kwid,4,8,Tyre service,3150,2450,Yes,1,Not currently planning service,700,3150
+GK0331,2021-08-21 20:44:59,Gokak,Renault Kwid,4,8,Oil change,2150,1100,Maybe,1,Would consider local centre,1050,2150
+GK0332,2021-08-22 01:48:32,Gokak,Renault Triber,1,60,General repair,5150,2700,Yes,3,Would consider local centre,2450,15450
+GK0333,2021-08-23 06:54:48,Gokak,Renault Kwid,8,8,Periodic maintenance,3800,1950,Yes,1,Would consider local centre,1850,3800
+GK0334,2021-08-24 01:57:58,Ghataprabha,Renault Triber,5,8,General repair,5250,3150,Yes,2,Would consider local centre,2100,10500
+GK0335,2021-08-24 07:40:30,Ghataprabha,Renault Duster,9,50,Periodic maintenance,4650,2100,No,0,Would consider local centre,2550,0
+GK0336,2021-08-24 17:24:46,Ghataprabha,Renault Triber,2,12,Periodic maintenance,4550,1800,Yes,1,Would consider local centre,2750,4550
+GK0337,2021-08-26 05:53:43,Gokak,Renault Kiger,5,18,Periodic maintenance,4700,2000,Maybe,2,Would consider local centre,2700,9400
+GK0338,2021-08-26 13:03:19,Gokak,Renault Triber,5,50,Tyre service,3250,2250,Maybe,2,Would consider local centre,1000,6500
+GK0339,2021-08-27 08:16:53,Gokak,Renault Kwid,7,25,Brake service,3850,2100,Maybe,1,Would travel to existing centre,1750,3850
+GK0340,2021-08-27 12:05:24,Gokak Rural,Renault Kiger,6,18,Battery,6150,3950,Yes,1,Would consider local centre,2200,6150
+GK0341,2021-08-27 18:06:52,Gokak,Renault Kiger,7,8,Periodic maintenance,4150,2050,Yes,1,Would travel to existing centre,2100,4150
+GK0342,2021-08-28 02:34:20,Gokak,Renault Kwid,4,12,Brake service,4450,2150,Yes,1,Would consider local centre,2300,4450
+GK0343,2021-08-28 20:35:06,Konnur,Renault Triber,3,8,Oil change,1950,1150,Yes,2,Would consider local centre,800,3900
+GK0344,2021-08-30 02:30:05,Gokak Rural,Renault Duster,4,60,Oil change,1950,1100,Yes,1,Would consider local centre,850,1950
+GK0345,2021-08-30 18:21:59,Gokak,Renault Kwid,8,25,Periodic maintenance,4700,2100,Maybe,1,Not currently planning service,2600,4700
+GK0346,2021-08-30 20:22:29,Gokak,Renault Kiger,10,25,Periodic maintenance,4050,1900,Yes,1,Not currently planning service,2150,4050
+GK0347,2021-08-31 03:13:07,Gokak,Renault Kwid,8,5,Periodic maintenance,4000,2150,Yes,2,Not currently planning service,1850,8000
+GK0348,2021-08-31 23:41:55,Yadwad,Renault Triber,5,12,General repair,5050,3150,Yes,3,Would consider local centre,1900,15150
+GK0349,2021-09-01 01:55:28,Mudalgi,Renault Kwid,7,50,Brake service,3950,2150,No,0,Would travel to existing centre,1800,0
+GK0350,2021-09-01 02:48:30,Gokak,Renault Kiger,6,25,Brake service,3650,2250,No,0,Would consider local centre,1400,0
+GK0351,2021-09-02 02:08:47,Gokak,Renault Captur,10,50,Tyre service,2750,2300,Maybe,0,Would travel to existing centre,450,0
+GK0352,2021-09-02 05:18:44,Konnur,Renault Kwid,10,25,Oil change,2450,1150,Yes,1,Would consider local centre,1300,2450
+GK0353,2021-09-02 15:08:15,Gokak,Renault Duster,5,32,Periodic maintenance,4850,1850,Yes,2,Would travel to existing centre,3000,9700
+GK0354,2021-09-02 23:40:40,Gokak,Renault Kwid,5,12,Periodic maintenance,4300,1850,Yes,1,Would travel to existing centre,2450,4300
+GK0355,2021-09-03 09:21:30,Ghataprabha,Renault Kwid,4,40,Tyre service,2700,2150,Maybe,1,Would consider local centre,550,2700
+GK0356,2021-09-04 06:37:35,Other nearby,Renault Duster,4,12,Periodic maintenance,4850,1950,Maybe,1,Would consider local centre,2900,4850
+GK0357,2021-09-04 07:27:34,Mudalgi,Renault Duster,2,50,Battery,4950,4600,Yes,1,Would travel to existing centre,350,4950
+GK0358,2021-09-04 11:14:48,Gokak Rural,Renault Triber,8,12,Battery,5250,4300,Maybe,1,Would consider local centre,950,5250
+GK0359,2021-09-06 15:39:42,Gokak,Renault Kiger,4,50,Periodic maintenance,3850,1950,Maybe,0,Would consider local centre,1900,0
+GK0360,2021-09-06 23:22:24,Mudalgi,Renault Kwid,3,12,General repair,5350,2650,Maybe,1,Would travel to existing centre,2700,5350
+GK0361,2021-09-07 06:22:57,Konnur,Renault Duster,8,25,Oil change,2300,1100,Yes,2,Would travel to existing centre,1200,4600
+GK0362,2021-09-07 15:36:11,Other nearby,Renault Kiger,10,40,Oil change,2400,1200,Yes,2,Would consider local centre,1200,4800
+GK0363,2021-09-08 00:14:00,Gokak,Renault Kiger,10,18,Periodic maintenance,3950,2200,Maybe,0,Would consider local centre,1750,0
+GK0364,2021-09-08 00:35:58,Konnur,Renault Kwid,3,25,Periodic maintenance,4700,1900,Yes,2,Would consider local centre,2800,9400
+GK0365,2021-09-08 00:41:19,Ghataprabha,Renault Triber,5,25,AC repair,3950,2400,Yes,1,Not currently planning service,1550,3950
+GK0366,2021-09-08 00:55:10,Gokak,Renault Triber,7,12,Battery,5250,4100,No,0,Would consider local centre,1150,0
+GK0367,2021-09-08 06:55:15,Gokak,Renault Kiger,1,40,AC repair,5000,2300,Yes,1,Would consider local centre,2700,5000
+GK0368,2021-09-09 01:28:50,Gokak,Renault Kiger,1,25,Periodic maintenance,3850,2050,Yes,1,Would consider local centre,1800,3850
+GK0369,2021-09-09 19:18:22,Yadwad,Renault Triber,9,18,Oil change,2150,1100,Yes,1,Would consider local centre,1050,2150
+GK0370,2021-09-11 07:10:39,Gokak Rural,Renault Kiger,9,12,General repair,4250,3200,Yes,1,Would consider local centre,1050,4250
+GK0371,2021-09-11 15:33:25,Gokak,Renault Duster,7,60,AC repair,5050,2250,Maybe,1,Not currently planning service,2800,5050
+GK0372,2021-09-11 22:03:43,Gokak,Renault Kwid,1,40,Battery,5600,4350,Yes,1,Would travel to existing centre,1250,5600
+GK0373,2021-09-12 06:27:17,Gokak Rural,Renault Duster,6,40,Brake service,3300,1900,Maybe,1,Would travel to existing centre,1400,3300
+GK0374,2021-09-12 11:26:59,Konnur,Renault Triber,7,50,General repair,5550,3000,No,0,Would consider local centre,2550,0
+GK0375,2021-09-13 14:56:36,Gokak,Renault Duster,7,12,Brake service,3950,1950,Yes,1,Would travel to existing centre,2000,3950
+GK0376,2021-09-13 22:11:46,Gokak,Renault Kiger,1,25,General repair,5050,2800,No,0,Would travel to existing centre,2250,0
+GK0377,2021-09-14 07:27:44,Gokak,Renault Kwid,10,12,Oil change,2100,1200,Yes,1,Would travel to existing centre,900,2100
+GK0378,2021-09-14 22:07:09,Konnur,Renault Triber,10,8,Tyre service,2750,2350,No,0,Would consider local centre,400,0
+GK0379,2021-09-15 09:04:49,Gokak,Renault Duster,8,50,AC repair,5250,2400,Yes,1,Would consider local centre,2850,5250
+GK0380,2021-09-15 19:18:42,Konnur,Renault Kwid,4,8,Tyre service,2850,2300,Yes,2,Would travel to existing centre,550,5700
+GK0381,2021-09-16 00:31:57,Konnur,Renault Captur,4,18,Oil change,2000,1050,Yes,1,Not currently planning service,950,2000
+GK0382,2021-09-16 02:03:37,Konnur,Renault Duster,7,5,Periodic maintenance,4400,2000,Yes,2,Not currently planning service,2400,8800
+GK0383,2021-09-17 02:05:56,Gokak,Renault Kwid,3,32,Periodic maintenance,4900,2150,Maybe,2,Would travel to existing centre,2750,9800
+GK0384,2021-09-18 08:07:40,Gokak,Renault Kwid,6,18,AC repair,5050,2350,Yes,1,Would consider local centre,2700,5050
+GK0385,2021-09-18 10:56:02,Gokak,Renault Duster,8,18,Periodic maintenance,3800,1850,Yes,1,Would travel to existing centre,1950,3800
+GK0386,2021-09-20 02:17:37,Yadwad,Renault Duster,3,12,Oil change,1950,1100,Yes,1,Would consider local centre,850,1950
+GK0387,2021-09-20 05:36:00,Gokak,Renault Kwid,5,32,Oil change,2150,1150,Maybe,1,Would consider local centre,1000,2150
+GK0388,2021-09-20 11:57:10,Gokak,Renault Kwid,9,5,Brake service,3900,2000,Maybe,0,Would travel to existing centre,1900,0
+GK0389,2021-09-21 00:54:24,Mudalgi,Renault Kwid,7,8,Oil change,2350,1250,Yes,2,Would consider local centre,1100,4700
+GK0390,2021-09-21 03:47:39,Gokak,Renault Kwid,9,40,Oil change,2200,1150,Maybe,0,Would travel to existing centre,1050,0
+GK0391,2021-09-21 09:10:48,Gokak,Renault Kwid,5,12,AC repair,5150,2250,Yes,1,Would travel to existing centre,2900,5150
+GK0392,2021-09-21 09:11:48,Ghataprabha,Renault Triber,8,25,Periodic maintenance,4050,2150,Yes,1,Not currently planning service,1900,4050
+GK0393,2021-09-21 13:08:48,Konnur,Renault Kiger,6,8,Tyre service,3350,2350,Yes,1,Would consider local centre,1000,3350
+GK0394,2021-09-21 23:30:41,Gokak,Renault Kwid,6,8,Tyre service,3000,2300,Yes,1,Would consider local centre,700,3000
+GK0395,2021-09-22 09:42:29,Gokak,Renault Triber,1,18,General repair,5550,2750,No,0,Would consider local centre,2800,0
+GK0396,2021-09-22 15:35:30,Yadwad,Renault Kwid,5,25,Oil change,2000,1050,No,0,Not currently planning service,950,0
+GK0397,2021-09-23 05:11:19,Mudalgi,Renault Kiger,5,60,Periodic maintenance,4550,2100,Yes,1,Would consider local centre,2450,4550
+GK0398,2021-09-23 14:07:39,Mudalgi,Renault Kwid,9,25,Battery,5200,4300,Maybe,2,Would travel to existing centre,900,10400
+GK0399,2021-09-23 19:51:47,Gokak,Renault Kiger,1,40,Brake service,3800,2100,Yes,1,Would consider local centre,1700,3800
+GK0400,2021-09-24 05:07:29,Mudalgi,Renault Triber,1,12,Tyre service,2800,2450,No,0,Would consider local centre,350,0
+GK0401,2021-09-24 15:15:12,Gokak,Renault Kiger,7,12,Brake service,3600,1950,Maybe,0,Would consider local centre,1650,0
+GK0402,2021-09-25 03:32:12,Gokak,Renault Kwid,7,40,Periodic maintenance,3850,1950,Maybe,1,Would travel to existing centre,1900,3850
+GK0403,2021-09-25 22:05:47,Gokak Rural,Renault Triber,1,32,Tyre service,3100,2150,Maybe,1,Would travel to existing centre,950,3100
+GK0404,2021-09-27 00:39:02,Gokak,Renault Triber,1,40,Periodic maintenance,4650,1800,Yes,1,Not currently planning service,2850,4650
+GK0405,2021-09-27 06:22:40,Gokak,Renault Kwid,6,40,Periodic maintenance,4000,1950,Yes,2,Would travel to existing centre,2050,8000
+GK0406,2021-09-27 07:04:29,Gokak,Renault Kwid,7,12,AC repair,4300,2350,Maybe,1,Would consider local centre,1950,4300
+GK0407,2021-09-27 19:33:51,Gokak,Renault Duster,7,8,General repair,4550,2600,Yes,2,Not currently planning service,1950,9100
+GK0408,2021-09-27 21:42:57,Gokak,Renault Triber,10,12,Periodic maintenance,3900,2200,Maybe,2,Would travel to existing centre,1700,7800
+GK0409,2021-09-27 23:01:20,Gokak,Renault Kiger,8,40,Brake service,3950,2200,No,0,Not currently planning service,1750,0
+GK0410,2021-09-28 14:33:02,Gokak,Renault Kwid,3,12,General repair,4450,2650,Maybe,0,Would consider local centre,1800,0
+GK0411,2021-09-28 15:43:58,Gokak,Renault Kwid,3,32,Brake service,3550,1950,Maybe,0,Would travel to existing centre,1600,0
+GK0412,2021-09-29 01:52:19,Gokak,Renault Triber,8,18,Battery,5000,4100,Maybe,0,Would travel to existing centre,900,0
+GK0413,2021-09-29 23:31:29,Gokak Rural,Renault Kwid,2,12,General repair,4750,3100,No,0,Would consider local centre,1650,0
+GK0414,2021-10-02 00:00:07,Gokak Rural,Renault Triber,8,25,General repair,4850,2950,Maybe,1,Would travel to existing centre,1900,4850
+GK0415,2021-10-03 10:19:36,Mudalgi,Renault Triber,3,32,Battery,4700,4200,No,0,Would travel to existing centre,500,0
+GK0416,2021-10-03 11:04:40,Yadwad,Renault Kwid,7,12,AC repair,4450,2250,No,0,Would travel to existing centre,2200,0
+GK0417,2021-10-04 14:36:36,Mudalgi,Renault Duster,4,5,Periodic maintenance,4400,2150,Yes,1,Would travel to existing centre,2250,4400
+GK0418,2021-10-04 22:27:47,Gokak,Renault Kiger,5,8,General repair,4550,2650,Yes,1,Not currently planning service,1900,4550
+GK0419,2021-10-05 17:06:31,Yadwad,Renault Duster,8,50,Oil change,2400,1200,Maybe,0,Would consider local centre,1200,0
+GK0420,2021-10-06 05:46:11,Gokak Rural,Renault Kwid,1,32,AC repair,4000,2150,No,0,Would travel to existing centre,1850,0
+GK0421,2021-10-06 15:02:52,Gokak,Renault Kwid,1,12,Tyre service,2900,2400,Maybe,1,Would travel to existing centre,500,2900
+GK0422,2021-10-06 23:30:02,Gokak,Renault Kwid,7,5,Brake service,4450,2150,Yes,1,Would travel to existing centre,2300,4450
+GK0423,2021-10-08 17:20:31,Gokak,Renault Triber,4,12,Battery,6000,4400,No,0,Would travel to existing centre,1600,0
+GK0424,2021-10-09 03:55:39,Gokak,Renault Kwid,10,5,Battery,5850,4100,No,0,Would travel to existing centre,1750,0
+GK0425,2021-10-09 06:47:41,Gokak,Renault Triber,10,18,Periodic maintenance,3750,2150,No,0,Would consider local centre,1600,0
+GK0426,2021-10-09 12:51:46,Mudalgi,Renault Kwid,1,32,Brake service,4150,2150,Maybe,1,Would consider local centre,2000,4150
+GK0427,2021-10-09 15:39:47,Gokak,Renault Kwid,2,12,Periodic maintenance,4500,1950,Yes,1,Would travel to existing centre,2550,4500
+GK0428,2021-10-10 13:48:00,Gokak Rural,Renault Triber,9,5,General repair,5350,2650,No,0,Not currently planning service,2700,0
+GK0429,2021-10-10 16:51:41,Gokak,Renault Kwid,9,40,General repair,4350,2650,Yes,2,Would travel to existing centre,1700,8700
+GK0430,2021-10-11 04:05:49,Konnur,Renault Triber,4,8,Oil change,2000,1200,Yes,1,Would consider local centre,800,2000
+GK0431,2021-10-11 20:02:44,Gokak Rural,Renault Duster,5,32,Battery,5250,4400,Maybe,1,Would travel to existing centre,850,5250
+GK0432,2021-10-11 21:04:41,Gokak Rural,Renault Captur,7,32,Periodic maintenance,3650,1950,No,0,Would travel to existing centre,1700,0
+GK0433,2021-10-12 08:07:55,Other nearby,Renault Kwid,2,32,Tyre service,2750,2450,No,0,Would consider local centre,300,0
+GK0434,2021-10-13 06:02:31,Gokak,Renault Kwid,4,18,Oil change,2450,1050,Maybe,1,Not currently planning service,1400,2450
+GK0435,2021-10-13 20:51:04,Konnur,Renault Captur,4,5,General repair,4450,3050,Maybe,0,Would travel to existing centre,1400,0
+GK0436,2021-10-14 07:30:24,Gokak,Renault Duster,3,40,General repair,4850,3200,Yes,1,Would consider local centre,1650,4850
+GK0437,2021-10-14 18:49:42,Gokak,Renault Captur,1,18,Oil change,2600,1200,Yes,2,Would travel to existing centre,1400,5200
+GK0438,2021-10-15 11:38:25,Gokak,Renault Kwid,10,60,AC repair,4250,2100,No,0,Would travel to existing centre,2150,0
+GK0439,2021-10-15 21:10:26,Gokak,Renault Triber,4,12,Oil change,2400,1200,Yes,1,Not currently planning service,1200,2400
+GK0440,2021-10-17 11:22:52,Gokak,Renault Duster,8,25,AC repair,4400,2300,Yes,1,Would consider local centre,2100,4400
+GK0441,2021-10-18 16:06:34,Gokak,Renault Kwid,1,50,AC repair,4350,2150,Yes,1,Would consider local centre,2200,4350
+GK0442,2021-10-18 18:16:28,Gokak,Renault Triber,9,5,Brake service,4200,2250,No,0,Not currently planning service,1950,0
+GK0443,2021-10-20 06:26:48,Yadwad,Renault Kwid,8,18,Periodic maintenance,4150,2000,Yes,2,Not currently planning service,2150,8300
+GK0444,2021-10-20 08:33:37,Konnur,Renault Kwid,6,18,General repair,4550,2900,Yes,2,Would consider local centre,1650,9100
+GK0445,2021-10-20 18:26:12,Gokak,Renault Duster,3,32,Oil change,2400,1250,Yes,1,Would travel to existing centre,1150,2400
+GK0446,2021-10-20 21:39:08,Yadwad,Renault Kiger,9,60,Battery,5400,4300,Maybe,0,Would consider local centre,1100,0
+GK0447,2021-10-21 11:49:52,Gokak,Renault Kiger,8,25,Periodic maintenance,3900,2100,Yes,1,Would consider local centre,1800,3900
+GK0448,2021-10-21 12:32:39,Ghataprabha,Renault Kwid,4,5,Periodic maintenance,4200,2000,Maybe,0,Would travel to existing centre,2200,0
+GK0449,2021-10-22 08:16:40,Gokak Rural,Renault Kiger,1,25,Periodic maintenance,4800,2000,Yes,1,Would travel to existing centre,2800,4800
+GK0450,2021-10-23 16:30:20,Gokak Rural,Renault Kwid,3,18,Periodic maintenance,3850,2000,Maybe,1,Would consider local centre,1850,3850
+GK0451,2021-10-24 01:24:28,Gokak,Renault Kwid,9,5,Oil change,2450,1100,No,0,Would travel to existing centre,1350,0
+GK0452,2021-10-24 01:26:23,Gokak,Renault Kwid,2,12,Periodic maintenance,4350,1900,Maybe,0,Would travel to existing centre,2450,0
+GK0453,2021-10-24 06:10:28,Gokak,Renault Kwid,8,32,Periodic maintenance,3900,2000,Yes,1,Would travel to existing centre,1900,3900
+GK0454,2021-10-24 13:39:06,Gokak,Renault Kwid,5,60,Periodic maintenance,3700,2050,Yes,1,Would consider local centre,1650,3700
+GK0455,2021-10-24 15:00:30,Mudalgi,Renault Triber,9,8,General repair,5200,3050,Maybe,1,Would consider local centre,2150,5200
+GK0456,2021-10-24 20:22:12,Gokak Rural,Renault Triber,5,18,Brake service,3500,2300,No,0,Would consider local centre,1200,0
+GK0457,2021-10-26 19:22:39,Gokak,Renault Triber,2,18,Tyre service,2600,2400,Maybe,1,Would travel to existing centre,200,2600
+GK0458,2021-10-26 22:18:16,Gokak,Renault Triber,2,18,Tyre service,2600,2200,Maybe,0,Would consider local centre,400,0
+GK0459,2021-10-27 01:07:11,Gokak,Renault Triber,7,60,General repair,5650,3100,Yes,2,Would travel to existing centre,2550,11300
+GK0460,2021-10-27 10:49:17,Mudalgi,Renault Duster,9,12,Oil change,2400,1100,No,0,Would consider local centre,1300,0
+GK0461,2021-10-27 16:49:00,Ghataprabha,Renault Kwid,1,25,Tyre service,2600,2400,Yes,2,Would travel to existing centre,200,5200
+GK0462,2021-10-28 08:34:12,Gokak Rural,Renault Triber,5,12,Oil change,2300,1150,Maybe,1,Would travel to existing centre,1150,2300
+GK0463,2021-10-28 10:27:22,Gokak,Renault Kwid,1,12,General repair,5100,3150,Yes,1,Would travel to existing centre,1950,5100
+GK0464,2021-10-28 21:47:37,Gokak,Renault Kiger,4,40,Periodic maintenance,4800,2000,No,0,Would travel to existing centre,2800,0
+GK0465,2021-10-29 14:45:54,Gokak Rural,Renault Triber,9,8,Periodic maintenance,4500,2150,No,0,Would travel to existing centre,2350,0
+GK0466,2021-10-30 02:26:05,Mudalgi,Renault Triber,5,8,Brake service,4350,2150,Yes,1,Would consider local centre,2200,4350
+GK0467,2021-11-01 14:02:47,Gokak,Renault Kwid,10,12,Brake service,4300,2250,Maybe,1,Would consider local centre,2050,4300
+GK0468,2021-11-02 12:22:33,Mudalgi,Renault Triber,7,12,Periodic maintenance,4700,2000,Yes,1,Would consider local centre,2700,4700
+GK0469,2021-11-02 16:41:45,Gokak,Renault Triber,9,25,AC repair,5000,2050,Yes,1,Not currently planning service,2950,5000
+GK0470,2021-11-02 22:57:28,Yadwad,Renault Duster,2,12,Periodic maintenance,4900,2000,Yes,1,Would travel to existing centre,2900,4900
+GK0471,2021-11-03 07:37:10,Gokak,Renault Triber,7,12,Periodic maintenance,3750,1800,Yes,1,Would consider local centre,1950,3750
+GK0472,2021-11-03 16:36:00,Gokak,Renault Kwid,3,8,Tyre service,2700,2250,Yes,1,Not currently planning service,450,2700
+GK0473,2021-11-03 17:16:34,Gokak,Renault Kiger,8,8,General repair,5500,3000,No,0,Would consider local centre,2500,0
+GK0474,2021-11-04 16:07:15,Gokak Rural,Renault Triber,5,50,Tyre service,3450,2150,Yes,1,Not currently planning service,1300,3450
+GK0475,2021-11-05 14:29:30,Gokak Rural,Renault Triber,8,32,Oil change,2350,1150,Yes,2,Not currently planning service,1200,4700
+GK0476,2021-11-05 20:41:59,Konnur,Renault Kiger,1,32,AC repair,4050,2450,Maybe,1,Would travel to existing centre,1600,4050
+GK0477,2021-11-06 05:37:15,Gokak,Renault Kwid,3,8,Periodic maintenance,4150,2000,Maybe,1,Would travel to existing centre,2150,4150
+GK0478,2021-11-07 01:44:37,Gokak Rural,Renault Triber,7,50,Periodic maintenance,3600,2000,Yes,1,Not currently planning service,1600,3600
+GK0479,2021-11-07 05:52:00,Gokak,Renault Triber,3,32,Periodic maintenance,4750,2050,Yes,1,Would consider local centre,2700,4750
+GK0480,2021-11-07 12:19:45,Konnur,Renault Kiger,9,40,Brake service,4300,2250,Yes,1,Not currently planning service,2050,4300
+GK0481,2021-11-07 21:03:25,Ghataprabha,Renault Kwid,5,18,General repair,5750,2800,Maybe,2,Would travel to existing centre,2950,11500
+GK0482,2021-11-08 00:31:09,Gokak Rural,Renault Kiger,6,40,Periodic maintenance,4250,1950,Yes,1,Would travel to existing centre,2300,4250
+GK0483,2021-11-09 16:02:02,Gokak Rural,Renault Triber,3,25,Brake service,4000,2000,Yes,1,Would consider local centre,2000,4000
+GK0484,2021-11-10 11:10:57,Gokak,Renault Triber,8,40,General repair,5300,3050,Yes,3,Would travel to existing centre,2250,15900
+GK0485,2021-11-11 12:54:13,Gokak,Renault Triber,4,32,Periodic maintenance,3750,1850,Maybe,0,Would travel to existing centre,1900,0
+GK0486,2021-11-12 05:46:08,Konnur,Renault Kwid,9,18,Periodic maintenance,4200,2150,No,0,Would travel to existing centre,2050,0
+GK0487,2021-11-12 17:21:36,Gokak,Renault Kwid,9,8,General repair,4700,3050,No,0,Would consider local centre,1650,0
+GK0488,2021-11-12 23:19:56,Yadwad,Renault Duster,8,18,Oil change,2050,1100,Maybe,1,Would consider local centre,950,2050
+GK0489,2021-11-13 11:17:33,Gokak,Renault Triber,1,40,Periodic maintenance,4600,2200,Maybe,1,Would consider local centre,2400,4600
+GK0490,2021-11-13 14:25:07,Gokak,Renault Kwid,5,25,Periodic maintenance,4450,2200,Yes,2,Would travel to existing centre,2250,8900
+GK0491,2021-11-14 13:50:21,Gokak Rural,Renault Duster,6,18,General repair,5000,3000,Yes,1,Not currently planning service,2000,5000
+GK0492,2021-11-15 15:05:28,Gokak,Renault Duster,5,60,Periodic maintenance,4550,1850,Maybe,0,Would consider local centre,2700,0
+GK0493,2021-11-15 19:29:28,Yadwad,Renault Triber,7,18,Brake service,3850,2250,Maybe,0,Would travel to existing centre,1600,0
+GK0494,2021-11-16 11:10:23,Gokak,Renault Triber,4,25,Battery,6300,4000,Maybe,0,Would travel to existing centre,2300,0
+GK0495,2021-11-17 00:47:50,Other nearby,Renault Triber,3,12,Oil change,2600,1150,Maybe,1,Would travel to existing centre,1450,2600
+GK0496,2021-11-18 13:56:58,Gokak Rural,Renault Kiger,7,18,Periodic maintenance,4650,2150,No,0,Not currently planning service,2500,0
+GK0497,2021-11-18 18:29:25,Gokak,Renault Kwid,3,32,AC repair,4250,2050,No,0,Would consider local centre,2200,0
+GK0498,2021-11-19 06:07:01,Gokak,Renault Triber,10,8,Periodic maintenance,3800,2200,No,0,Would consider local centre,1600,0
+GK0499,2021-11-19 18:33:07,Gokak,Renault Captur,3,50,Oil change,2050,1150,Yes,1,Would consider local centre,900,2050
+GK0500,2021-11-20 03:18:45,Mudalgi,Renault Duster,7,12,Tyre service,2600,2200,Yes,1,Would travel to existing centre,400,2600
+GK0501,2021-11-21 06:44:22,Gokak Rural,Renault Triber,5,25,Periodic maintenance,4150,1900,Yes,1,Would consider local centre,2250,4150
+GK0502,2021-11-22 23:11:03,Gokak,Renault Kwid,1,12,Oil change,2150,1100,Maybe,1,Would consider local centre,1050,2150
+GK0503,2021-11-24 02:25:52,Gokak Rural,Renault Kiger,10,32,Periodic maintenance,3800,2150,Yes,2,Not currently planning service,1650,7600
+GK0504,2021-11-26 17:06:55,Mudalgi,Renault Kwid,9,40,Periodic maintenance,4700,2150,Maybe,0,Would consider local centre,2550,0
+GK0505,2021-11-27 02:54:19,Mudalgi,Renault Kwid,4,5,General repair,5550,2950,Yes,1,Would travel to existing centre,2600,5550
+GK0506,2021-11-27 14:44:20,Gokak,Renault Kwid,8,50,AC repair,3850,2350,Maybe,1,Would consider local centre,1500,3850
+GK0507,2021-11-28 13:19:25,Gokak,Renault Duster,1,12,Oil change,2550,1150,Yes,1,Not currently planning service,1400,2550
+GK0508,2021-12-02 19:50:59,Mudalgi,Renault Kwid,10,32,Periodic maintenance,4250,2050,No,0,Would consider local centre,2200,0
+GK0509,2021-12-04 03:18:28,Gokak Rural,Renault Triber,9,5,Tyre service,3200,2250,Yes,1,Would travel to existing centre,950,3200
+GK0510,2021-12-04 13:29:47,Other nearby,Renault Duster,8,25,General repair,5250,2850,Maybe,1,Would consider local centre,2400,5250
+GK0511,2021-12-04 16:30:49,Gokak,Renault Triber,4,18,Brake service,4350,2050,No,0,Would consider local centre,2300,0
+GK0512,2021-12-05 04:03:47,Yadwad,Renault Kwid,8,12,Brake service,3550,2200,Yes,2,Would consider local centre,1350,7100
+GK0513,2021-12-05 13:18:38,Gokak Rural,Renault Kwid,5,25,AC repair,4750,2250,No,0,Would travel to existing centre,2500,0
+GK0514,2021-12-05 23:39:15,Gokak,Renault Kwid,10,60,Brake service,3900,2150,Yes,1,Would travel to existing centre,1750,3900
+GK0515,2021-12-06 19:14:30,Gokak,Renault Kwid,6,12,General repair,5600,2950,No,0,Would travel to existing centre,2650,0
+GK0516,2021-12-08 11:32:08,Gokak Rural,Renault Kwid,2,5,Oil change,1950,1050,Yes,1,Not currently planning service,900,1950
+GK0517,2021-12-09 07:17:24,Gokak Rural,Renault Triber,9,5,Battery,5450,4300,Yes,2,Would consider local centre,1150,10900
+GK0518,2021-12-10 21:40:40,Gokak,Renault Duster,7,25,General repair,4550,3200,Maybe,0,Would travel to existing centre,1350,0
+GK0519,2021-12-11 20:00:19,Gokak Rural,Renault Kwid,2,40,Tyre service,3350,2350,Maybe,1,Not currently planning service,1000,3350
+GK0520,2021-12-11 20:48:31,Gokak Rural,Renault Duster,9,32,Battery,5450,4500,No,0,Would consider local centre,950,0
+GK0521,2021-12-12 10:27:00,Ghataprabha,Renault Kwid,3,60,Oil change,1900,1200,Yes,1,Would travel to existing centre,700,1900
+GK0522,2021-12-12 19:24:02,Gokak Rural,Renault Kwid,6,5,Periodic maintenance,4600,2000,No,0,Would travel to existing centre,2600,0
+GK0523,2021-12-13 03:38:43,Mudalgi,Renault Duster,1,12,Oil change,2050,1150,No,0,Would travel to existing centre,900,0
+GK0524,2021-12-13 20:19:15,Ghataprabha,Renault Duster,5,25,Periodic maintenance,3600,2050,Yes,1,Would consider local centre,1550,3600
+GK0525,2021-12-14 17:24:30,Other nearby,Renault Triber,8,12,Brake service,3350,2050,Yes,1,Would travel to existing centre,1300,3350
+GK0526,2021-12-14 20:29:55,Ghataprabha,Renault Duster,6,12,Oil change,2250,1150,Yes,2,Not currently planning service,1100,4500
+GK0527,2021-12-15 08:12:32,Gokak,Renault Kiger,3,12,Oil change,1950,1150,No,0,Would travel to existing centre,800,0
+GK0528,2021-12-15 12:59:44,Yadwad,Renault Kiger,7,40,Periodic maintenance,4150,1850,Yes,1,Would consider local centre,2300,4150
+GK0529,2021-12-17 03:00:01,Gokak,Renault Kwid,9,18,Oil change,2500,1200,No,0,Would consider local centre,1300,0
+GK0530,2021-12-17 15:41:21,Gokak Rural,Renault Triber,3,18,Brake service,3600,2150,Yes,1,Would travel to existing centre,1450,3600
+GK0531,2021-12-19 00:58:17,Gokak,Renault Triber,2,18,General repair,5200,3000,Yes,1,Would consider local centre,2200,5200
+GK0532,2021-12-19 02:05:47,Gokak,Renault Kwid,4,5,Periodic maintenance,4600,2100,No,0,Not currently planning service,2500,0
+GK0533,2021-12-19 05:46:49,Mudalgi,Renault Duster,7,25,Periodic maintenance,4000,2050,Yes,1,Would travel to existing centre,1950,4000
+GK0534,2021-12-20 02:35:12,Gokak,Renault Triber,3,25,General repair,5700,3150,Yes,1,Would travel to existing centre,2550,5700
+GK0535,2021-12-20 06:20:54,Gokak,Renault Kwid,5,32,Tyre service,3050,2100,Yes,1,Would consider local centre,950,3050
+GK0536,2021-12-21 13:51:12,Gokak,Renault Kwid,5,18,Periodic maintenance,4700,2150,No,0,Not currently planning service,2550,0
+GK0537,2021-12-22 09:04:24,Gokak,Renault Kwid,1,25,General repair,4550,3150,Yes,1,Would consider local centre,1400,4550
+GK0538,2021-12-22 16:14:50,Konnur,Renault Kwid,3,18,Oil change,2500,1150,Yes,3,Would travel to existing centre,1350,7500
+GK0539,2021-12-22 18:30:48,Ghataprabha,Renault Kwid,7,50,Periodic maintenance,3600,1900,Yes,1,Not currently planning service,1700,3600
+GK0540,2021-12-23 09:46:41,Gokak,Renault Triber,9,18,General repair,4250,2850,Yes,1,Would travel to existing centre,1400,4250
+GK0541,2021-12-24 08:23:46,Gokak,Renault Triber,1,12,Brake service,4450,2050,Yes,1,Would travel to existing centre,2400,4450
+GK0542,2021-12-24 17:45:47,Gokak,Renault Triber,9,25,Periodic maintenance,4550,2200,No,0,Would consider local centre,2350,0
+GK0543,2021-12-25 19:54:23,Gokak,Renault Duster,1,32,Tyre service,2600,2100,Yes,2,Would consider local centre,500,5200
+GK0544,2021-12-26 09:54:46,Yadwad,Renault Duster,10,18,Oil change,1950,1200,No,0,Would consider local centre,750,0
+GK0545,2021-12-26 11:02:02,Other nearby,Renault Triber,3,5,General repair,5600,3050,No,0,Not currently planning service,2550,0
+GK0546,2021-12-28 12:32:47,Gokak,Renault Kiger,9,25,Periodic maintenance,4000,2100,No,0,Would travel to existing centre,1900,0
+GK0547,2021-12-29 14:49:29,Gokak,Renault Kiger,10,8,Battery,5900,3850,Yes,1,Would consider local centre,2050,5900
+GK0548,2021-12-29 22:10:44,Gokak,Renault Triber,2,40,General repair,5250,2800,Maybe,2,Would travel to existing centre,2450,10500
+GK0549,2021-12-29 23:03:50,Mudalgi,Renault Kwid,8,25,General repair,5000,2750,Yes,1,Not currently planning service,2250,5000
+GK0550,2021-12-30 03:59:54,Yadwad,Renault Triber,3,40,Tyre service,3100,2150,Maybe,1,Would travel to existing centre,950,3100
