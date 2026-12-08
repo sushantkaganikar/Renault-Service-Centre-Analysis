@@ -1,12 +1,12 @@
-Renault Service Centre Analysis
+# Renault Service Centre Analysis
 
-Project Overview
+# Project Overview
 
 This project explores the feasibility of establishing a Renault service centre using illustrative 2021 data. It uses Python, MySQL, Excel, and Power BI to analyze estimated customer demand, service visits, and operating costs.
 
 Note: This project uses simulated data. Customer demand and service visit figures are estimates, not confirmed customers or actual completed services.
 
-Project Objectives
+# Project Objectives
 
 Explore the potential demand for a Renault service centre.
 
@@ -18,7 +18,7 @@ Evaluate estimated operating costs.
 
 Present the analysis through an interactive Power BI dashboard.
 
-Tools & Technologies
+# Tools & Technologies
 
 Python: Data cleaning and exploratory data analysis.
 
@@ -28,7 +28,7 @@ Excel: Data organization and analysis.
 
 Power BI: Dashboard development and visualization.
 
-Project Workflow
+# Project Workflow
 
 Prepared an illustrative 2021 dataset.
 
@@ -56,7 +56,7 @@ Operating cost analysis.
 
 ![Renault Service Centre Dashboard](renault-dashboard.png)
 
-Project Files
+# Project Files
 
 Power BI dashboard
 
