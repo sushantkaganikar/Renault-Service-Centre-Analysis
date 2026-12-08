@@ -11,3 +11,7 @@ A Power BI dashboard with Python and SQL analysis of illustrative 2021 data.
 - CSV files used for MySQL
 
 The Power BI report was built using a local MySQL database. Refreshing it may require setting up the database connection.
+
+## Power BI Dashboard
+
+![Renault Service Centre Dashboard](renault-dashboard.png)
